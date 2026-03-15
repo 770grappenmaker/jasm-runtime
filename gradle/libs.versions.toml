@@ -1,0 +1,11 @@
+[versions]
+jasm = "0.7.0"
+kotlin = "2.3.10"
+asm = "9.9.1"
+
+[libraries]
+jasm = { module = "com.roscopeco.jasm:jasm", version.ref = "jasm" }
+asm = { module = "org.ow2.asm:asm", version.ref = "asm" }
+
+[plugins]
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }

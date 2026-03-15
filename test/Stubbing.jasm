@@ -1,0 +1,11 @@
+public class test/Stubbing {
+    public static intToBool(I)Z {
+        iload 0
+        ireturn
+    }
+
+    public static boolToInt(Z)I {
+        iload 0
+        ireturn
+    }
+}
